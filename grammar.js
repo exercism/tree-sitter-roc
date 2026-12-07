@@ -451,7 +451,7 @@ module.exports = grammar({
     argument_patterns: ($) => $._pattern_args,
 
     // Tags and lambdas use the same atomic, trailing-comma argument syntax.
-    _pattern_args: ($) => sep1_tail($._atomic_pattern, ","),
+    _pattern_args: ($) => sep1_tail(choice($._atomic_pattern, $.as_pattern), ","),
     _atomic_pattern: ($) =>
       choice(
         "null",

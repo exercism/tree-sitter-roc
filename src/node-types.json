@@ -262,6 +262,10 @@
       "required": false,
       "types": [
         {
+          "type": "as_pattern",
+          "named": true
+        },
+        {
           "type": "const",
           "named": true
         },
@@ -5201,6 +5205,10 @@
           {
             "type": ",",
             "named": false
+          },
+          {
+            "type": "as_pattern",
+            "named": true
           },
           {
             "type": "const",

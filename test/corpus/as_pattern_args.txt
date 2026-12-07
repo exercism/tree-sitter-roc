@@ -1,0 +1,28 @@
+================================================================================
+As pattern in lambda arguments
+================================================================================
+
+f = |(a, b) as pair, c| pair
+
+--------------------------------------------------------------------------------
+
+(file
+  (value_declaration
+    (decl_left
+      (identifier_pattern
+        (identifier)))
+    (expr_body
+      (anon_fun_expr
+        (argument_patterns
+          (as_pattern
+            (tuple_pattern
+              (identifier_pattern
+                (identifier))
+              (identifier_pattern
+                (identifier)))
+            (identifier))
+          (identifier_pattern
+            (identifier)))
+        (expr_body
+          (variable_expr
+            (identifier)))))))
